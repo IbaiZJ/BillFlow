@@ -1,0 +1,20 @@
+meta {
+  name: Create
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/Item
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "billId": 1,
+    "quantity": 2,
+    "productId": 1,
+    "totalPrice": 1028.5
+  }
+}

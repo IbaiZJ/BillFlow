@@ -1,0 +1,21 @@
+meta {
+  name: Update (PUT)
+  type: http
+  seq: 7
+}
+
+put {
+  url: {{baseUrl}}/Customer/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Ana",
+    "surname": "Horvat",
+    "email": "ana.horvat@example.com",
+    "telephone": "+385 91 123 4567",
+    "cityId": 1
+  }
+}

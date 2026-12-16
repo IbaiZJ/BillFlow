@@ -1,0 +1,11 @@
+meta {
+  name: Bill without token (expect 401)
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Bill
+  body: none
+  auth: none
+}

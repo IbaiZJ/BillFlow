@@ -1,0 +1,16 @@
+meta {
+  name: List paginated
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Customer?_page=1&_limit=10
+  body: none
+  auth: none
+}
+
+params:query {
+  _page: 1
+  _limit: 10
+}

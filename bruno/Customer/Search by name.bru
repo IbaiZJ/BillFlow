@@ -1,0 +1,15 @@
+meta {
+  name: Search by name
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/Customer?name_like=an
+  body: none
+  auth: none
+}
+
+params:query {
+  name_like: an
+}

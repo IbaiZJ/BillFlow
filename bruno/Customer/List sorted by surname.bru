@@ -1,0 +1,16 @@
+meta {
+  name: List sorted by surname
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Customer?_sort=surname&_order=asc
+  body: none
+  auth: none
+}
+
+params:query {
+  _sort: surname
+  _order: asc
+}

@@ -1,0 +1,15 @@
+meta {
+  name: List by bill
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Item?billId=1
+  body: none
+  auth: inherit
+}
+
+params:query {
+  billId: 1
+}
