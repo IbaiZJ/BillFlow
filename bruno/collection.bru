@@ -6,14 +6,18 @@ auth:bearer {
   token: {{accessToken}}
 }
 
+vars:pre-request {
+  baseUrl: localhost:5173
+}
+
 docs {
   # BillFlow API (json-server)
-
+  
   Start the backend: `cd src/backend && npm run start-auth`
-
+  
   1. Select the **Local** environment.
   2. Run **Auth / Login** first: it stores the JWT in `accessToken`.
   3. Every other request inherits Bearer auth from the collection.
-
+  
   Public (no token): GET /Customer, GET /City.
 }
