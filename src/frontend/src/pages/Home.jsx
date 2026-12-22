@@ -1,3 +1,9 @@
+import { useAuth } from "../context/AuthContext";
+
 export const Home = () => {
-    return <>Kaixo</>
+    const { token } = useAuth();
+
+    return (<>
+        <p>{token ? "Logged in" : "Not logged in"}</p>
+    </>)
 }
