@@ -11,7 +11,7 @@ export const Header = () => {
   };
 
   return (
-    <header className="mx-auto flex max-w-4xl items-center justify-between px-6 py-6">
+    <header className="mx-auto flex max-w-page items-center justify-between px-6 py-6">
       <Link
         to="/"
         className="font-serif text-3xl font-[450] tracking-[-0.03em]"
